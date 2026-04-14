@@ -72,7 +72,7 @@
                     {{-- UMPAN BALIK ADMIN --}}
                     <h6 class="fw-semibold mb-3">
                         <i class="bi bi-chat-left-text me-1"></i>
-                        Umpan Balik Admin
+                        Umpan balik Admin
                     </h6>
 
                     @forelse ($aspirasi->umpanBaliks as $feedback)
@@ -89,7 +89,7 @@
                         </div>
                     @empty
                         <p class="text-muted fst-italic">
-                            Belum ada tanggapan dari admin.
+                            Belum ada tanggapan dari admin
                         </p>
                     @endforelse
 
